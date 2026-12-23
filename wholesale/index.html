@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Lobster&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+<title>Happy Place Ink · Wholesale Collection 2026 · Art by Traci Anderson</title>
+<!-- Editable source. Fonts used: Fredoka, Nunito, Lobster (Pacifico fallback) (free Google Fonts; install locally if missing).
+     Images live in ./images (see images/manifest.json for item codes, titles and original file locations).
+     Re-render the PDF with: python3 build.py  (or open in Chrome and Print > Save as PDF, landscape Letter, no margins, background graphics on). -->
+<style>
+@page{size:11in 8.5in;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--cream:#FBF6EC;--ink:#2B2B33;--aqua:#86DCD8;--teal:#1F8F8C;--coral:#F2876F;--pink:#EE8CB0;--sun:#F6C445;--leaf:#6DB36B;--soft:#5d5d66}
+html,body{background:var(--cream);color:var(--ink);font-family:'Nunito','Nunito Sans',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:11in;height:8.5in;position:relative;overflow:hidden;page-break-after:always;break-after:page;background:var(--cream)}
+.page:last-child{page-break-after:auto;break-after:auto}
+h1,h2,h3,.fred{font-family:'Fredoka','Baloo 2',sans-serif;font-weight:600}
+.script{font-family:'Lobster','Pacifico',cursive;font-weight:400}
+.dots{position:absolute;border-radius:50%}
+/* cover */
+.cover .left{position:absolute;left:0;top:0;width:4.625in;height:8.5in;padding:.7in .5in .55in .6in;display:flex;flex-direction:column}
+.cover .right{position:absolute;right:0;top:0;width:6.375in;height:8.5in}
+.cover .right img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .logo{width:3.5in;margin:.3in 0 0 -.1in}
+.cover .artist{font-size:25pt;color:var(--teal);margin-top:.12in;line-height:1.3}
+.cover .rule{width:1.1in;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--coral),var(--sun),var(--aqua));margin:.32in 0 .3in}
+.cover .wc{font-size:30pt;line-height:1.05;color:var(--ink)}
+.cover .wc span{color:var(--coral)}
+.cover .sub{font-size:12.5pt;color:var(--soft);margin-top:.18in;line-height:1.45}
+.cover .bottom{margin-top:auto;font-size:11pt;color:var(--soft);line-height:1.5}
+.cover .bottom b{color:var(--teal)}
+.pill{display:inline-block;padding:.05in .16in;border-radius:99px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:10.5pt;color:#fff}
+/* about */
+.about{display:flex}
+.about .art{width:4.6in;height:8.5in;position:relative;background:#F3E7D3;flex:none}
+.about .art .a1{position:absolute;left:.45in;top:.55in;width:2.55in;transform:rotate(-4deg);border:8px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.about .art .a2{position:absolute;left:1.75in;top:3.05in;width:2.5in;transform:rotate(3.5deg);border:8px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.about .art .a3{position:absolute;left:.35in;top:5.35in;width:2.35in;transform:rotate(-2deg);border:8px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.about .txt{padding:.6in .7in .5in .6in;flex:1;display:flex;flex-direction:column}
+.kick{font-family:'Fredoka',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:10.5pt;color:var(--coral)}
+.about h2{font-size:30pt;margin:.06in 0 .18in;color:var(--ink)}
+.about h2 .script{color:var(--teal);font-size:28pt}
+.about p{font-size:12.5pt;line-height:1.62;margin-bottom:.16in}
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:.12in;margin-top:auto}
+.badge{background:#fff;border-radius:14px;padding:.11in .16in;border-left:7px solid var(--c);font-size:11pt;line-height:1.35;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.badge b{display:block;font-family:'Fredoka',sans-serif;font-weight:600;font-size:12pt;color:var(--ink)}
+.sig{font-family:'Lobster','Pacifico',cursive;font-size:19pt;color:var(--coral);margin:0 0 .15in}
+/* collections */
+.coll{padding:.48in .55in .5in}
+.coll::before{content:"";position:absolute;left:0;top:0;width:100%;height:.16in;background:var(--accent)}
+.ch{display:flex;align-items:flex-end;justify-content:space-between;gap:.4in;margin-bottom:.2in}
+.ch h2{font-size:28pt;line-height:1}
+.ch .kick{color:var(--accent);filter:brightness(.8)}
+.ch p{font-size:11.5pt;color:var(--soft);max-width:4.6in;text-align:right;line-height:1.4}
+.grid{display:grid;gap:.18in}
+.g4{grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,2.95in)}
+.g2{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,2.95in)}
+.card{background:#fff;border-radius:14px;padding:.1in .1in .08in;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(60,40,20,.08);min-height:0}
+.mat{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#F6F0E4;border-radius:9px;padding:.08in;overflow:hidden}
+.mat img{max-width:100%;max-height:100%;object-fit:contain;display:block;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.cap{display:flex;align-items:center;gap:.08in;padding:.08in .03in .02in;min-height:.36in;flex-wrap:wrap}
+.code{flex:none;font-family:'Fredoka',sans-serif;font-weight:600;font-size:10pt;color:#fff;background:var(--accent);filter:saturate(1.05);border-radius:99px;padding:.025in .1in}
+.t{font-size:10.5pt;font-weight:700;line-height:1.15}
+.card.big .t{font-size:12pt}
+.card.big .code{font-size:11pt}
+.tag{flex:none;font-family:'Fredoka',sans-serif;font-weight:600;font-size:8pt;letter-spacing:.04em;border-radius:99px;padding:.02in .09in;text-transform:uppercase}
+.tag.orig{background:#E3F5F3;color:#1F8F8C}
+.tag.ai{background:#F4EADF;color:#8A6A3E}
+.legend{margin:.08in 0 .14in;padding:.1in .14in;background:#fff;border-radius:12px;border-left:6px solid var(--teal);font-size:10.5pt;line-height:1.4;color:var(--soft);box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.legend b{color:var(--ink);font-family:'Fredoka',sans-serif;font-weight:600}
+.note{background:var(--accent);border-radius:14px;padding:.3in .26in;color:#fff;display:flex;flex-direction:column;justify-content:center}
+.note h3{font-size:18pt;margin-bottom:.1in}
+.note p{font-size:11pt;line-height:1.45}
+.pf{position:absolute;left:.55in;right:.55in;bottom:.22in;display:flex;justify-content:space-between;font-size:9pt;color:#8a8790;font-family:'Fredoka',sans-serif}
+/* products */
+.std{padding:.55in .6in .5in}
+.std h2{font-size:28pt;margin:.04in 0 .12in}
+.lead{font-size:12.5pt;color:var(--soft);line-height:1.5;max-width:8.6in}
+.formats{display:grid;grid-template-columns:repeat(4,1fr);gap:.16in;margin:.25in 0 .26in}
+.fmt{background:#fff;border-radius:14px;padding:.16in .18in;border-top:7px solid var(--c);box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.fmt h3{font-size:14pt;margin-bottom:.05in}
+.fmt p{font-size:10.5pt;line-height:1.4;color:var(--soft)}
+.fmt .opt{font-size:9pt;font-family:'Fredoka',sans-serif;color:var(--c);filter:brightness(.8);text-transform:uppercase;letter-spacing:.08em}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);font-size:11pt}
+th{background:var(--teal);color:#fff;font-family:'Fredoka',sans-serif;font-weight:600;text-align:left;padding:.08in .16in;font-size:11pt}
+td{padding:.065in .16in;border-bottom:1px solid #EFE7D8}
+tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:#FDFAF4}
+td.tbd{color:#B0A99C;font-style:italic;width:1.45in}
+.foot{display:flex;gap:.18in;margin-top:.2in}
+.callout{flex:1;border-radius:14px;padding:.14in .2in;font-size:11pt;line-height:1.45}
+.callout b{font-family:'Fredoka',sans-serif;font-weight:600;font-size:12.5pt;display:block;margin-bottom:.02in}
+/* ordering */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:.2in;margin:.28in 0 .28in}
+.step{background:#fff;border-radius:16px;padding:.22in .22in;box-shadow:0 2px 8px rgba(0,0,0,.06);position:relative}
+.step .n{width:.5in;height:.5in;border-radius:50%;background:var(--c);color:#fff;font-family:'Fredoka',sans-serif;font-weight:600;font-size:18pt;display:flex;align-items:center;justify-content:center;margin-bottom:.1in}
+.step h3{font-size:15pt;margin-bottom:.06in}
+.step p{font-size:11pt;line-height:1.45;color:var(--soft)}
+.ex{font-family:'Fredoka',sans-serif;background:#F6F0E4;border-radius:8px;padding:.06in .1in;margin-top:.08in;font-size:10pt;color:var(--ink)}
+.two{display:grid;grid-template-columns:1.05fr 1fr;gap:.22in}
+.terms{background:#fff;border-radius:16px;padding:.2in .26in;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.terms h3,.contact h3{font-size:15pt;margin-bottom:.08in}
+.terms .row{display:flex;justify-content:space-between;padding:.06in 0;border-bottom:1px dashed #E6DCC8;font-size:11.5pt}
+.terms .row:last-child{border-bottom:none}
+.terms .row span:last-child{font-family:'Fredoka',sans-serif;font-weight:600;color:var(--coral)}
+.contact{background:var(--teal);color:#fff;border-radius:16px;padding:.2in .26in}
+.contact .li{font-size:12pt;line-height:1.35;margin:.07in 0}
+.contact .li b{font-family:'Fredoka',sans-serif;font-weight:500;display:block;font-size:9.5pt;text-transform:uppercase;letter-spacing:.1em;opacity:.85}
+/* back */
+.back{background:var(--aqua);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.back .panel{background:var(--cream);border-radius:28px;padding:.32in .9in .34in;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;z-index:2}
+.back .logo{width:3.5in}
+.back .artist{font-size:22pt;color:var(--teal);margin:.08in 0 .22in}
+.back .line{font-size:13pt;line-height:1.7}
+.back .line b{font-family:'Fredoka',sans-serif;font-weight:600}
+.back .thanks{font-family:'Fredoka',sans-serif;font-weight:600;font-size:14pt;color:var(--coral);margin-top:.2in}
+.strip{position:absolute;left:0;right:0;display:flex;gap:.12in;justify-content:center}
+.strip img{height:1.05in;border:5px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+.req{background:var(--teal);color:#fff;border-radius:16px;padding:.26in .34in;margin-top:.05in}
+.req p{font-family:'Fredoka',sans-serif;font-weight:500;font-size:17pt;line-height:1.35;margin-top:.06in}
+.req b{font-weight:600;color:#FFE79A}
+.peek{margin-top:.24in}
+.peek .row{display:flex;gap:.14in;margin-top:.1in;align-items:flex-end;justify-content:space-between}
+.peek img{height:1.5in;border:5px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.14)}
+.reqline{font-family:'Fredoka',sans-serif;font-weight:500;font-size:15pt;line-height:1.4;color:var(--ink);margin-top:.08in}
+.reqline b{color:var(--coral);font-weight:600}
+.reqsub{font-size:11.5pt;color:var(--soft);line-height:1.45;margin-top:.14in}
+</style><style id="web">
+/* Web adaptation: scale the landscape lookbook pages to fit the screen */
+html,body{background:#FEF6EC!important}
+.web-top{max-width:11in;margin:0 auto;padding:14px 12px 4px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-family:Poppins,system-ui,sans-serif}
+.web-top a.backlink{color:#167E87;font-weight:500;text-decoration:none;font-size:16px}
+.web-top a.backlink:hover{text-decoration:underline}
+.web-top a.pdf{display:inline-block;background:#167E87;color:#fff;font-weight:700;text-decoration:none;font-size:14px;padding:9px 16px;border-radius:999px}
+.web-top a:focus-visible{outline:3px solid #1A1A1A;outline-offset:3px}
+.sheet{width:11in;margin:14px auto 22px;box-shadow:0 8px 26px rgba(26,26,26,.12);background:#FBF6EC}
+.web-foot{max-width:11in;margin:0 auto 28px;padding:0 12px;text-align:center;font-family:Poppins,system-ui,sans-serif;color:#8C847A;font-size:14px}
+@media print{.web-top,.web-foot{display:none!important}.sheet{margin:0;box-shadow:none;width:auto!important;zoom:1!important}html,body{background:#fff!important}}
+</style>
+</head><body>
+<nav class="web-top" aria-label="Wholesale navigation">
+  <a class="backlink" href="../">&larr; Back to Happy Place Ink</a>
+  <a class="pdf" href="Happy-Place-Ink-Wholesale-Lookbook.pdf" download>Download the lookbook (PDF)</a>
+</nav>
+<div id="sheets">
+
+<div class="sheet"><section class="page cover">
+<div class="left">
+ <img class="logo" src="images/logo.png" alt="Happy Place Ink">
+ <div class="artist script">Art by Traci Anderson</div>
+ <div class="rule"></div>
+ <div class="wc fred">Wholesale<br>Collection <span>2026</span></div>
+ <div class="sub">Lookbook &amp; line sheet for boutiques and retail partners. Cheerful digital collage art of wildlife, favorite places, florals and whimsical animals.</div>
+ <div class="bottom"><b>Minnesota roots</b> · Montana love<br>traciandersonart@gmail.com<br>happyplaceink.com</div>
+</div>
+<div class="right"><img src="images-web/hero-MN-05.jpg" alt="Colorful Moose"></div>
+</section></div>
+<div class="sheet"><section class="page about">
+<div class="art">
+ <img class="a1" src="images-web/MN-01.jpg" alt="">
+ <img class="a2" src="images-web/FW-02.jpg" alt="">
+ <img class="a3" src="images-web/MT-03.jpg" alt="">
+</div>
+<div class="txt">
+ <div class="kick">About the artist</div>
+ <h2>Hi, I&rsquo;m Traci!</h2>
+ <p>I grew up in Minnesota and love Montana, so the lakes, landmarks and wildlife of both states show up all over my work. About 15 years ago I taught myself digital collage, and I&rsquo;ve been in love with it ever since. Every piece is built from layers of scrapbook papers and vintage ephemera, pieced together digitally until a moose, a loon or a jar of wildflowers comes to life.</p>
+ <p>My art is bright, cheerful and kid-friendly: wildlife, Montana and Minnesota places, florals, whimsical animals, nursery art and pets. It feels just as at home in a lake cabin as it does in a nursery. I&rsquo;d love to bring a little happy place to your shop and your customers.</p>
+ <div class="legend"><b>About the labels:</b> Pieces marked Original are 100% my own digital collage. Pieces marked AI-assisted were made with AI help trained on my style.</div>
+ <div class="sig">Traci</div>
+ <div class="badges">
+  <div class="badge" style="--c:var(--coral)"><b>Carried at Merry Piglets (Bemidji, MN)</b>A boutique where the owner tells me my art sells really well.</div>
+  <div class="badge" style="--c:var(--teal)"><b>Licensing with TurningArt</b>My work is licensed through TurningArt.</div>
+  <div class="badge" style="--c:var(--sun)"><b>A proven art business</b>I ran a successful art business before 2020.</div>
+  <div class="badge" style="--c:var(--pink)"><b>15 years of digital collage</b>Self-taught, using scrapbook papers and vintage ephemera.</div>
+ </div>
+</div>
+</section></div>
+<div class="sheet"><section class="page coll" style="--accent:#F2876F">
+<header class="ch"><div><div class="kick">Collection · MT</div><h2>Montana</h2></div><p>Big Sky favorites from my home state: Fort Peck Lake and the wildlife of Montana.</p></header>
+<div class="grid g2"><div class="card big"><div class="mat"><img src="images-web/MT-01.jpg" alt="Fort Peck Lake, Montana"></div>
+<div class="cap"><span class="code">MT-01</span><span class="t">Fort Peck Lake, Montana</span><span class="tag ai">AI-assisted</span></div></div><div class="card big"><div class="mat"><img src="images-web/MT-02.jpg" alt="Majestic Montana Moose"></div>
+<div class="cap"><span class="code">MT-02</span><span class="t">Majestic Montana Moose</span><span class="tag orig">Original</span></div></div><div class="card big"><div class="mat"><img src="images-web/MT-03.jpg" alt="Bighorn Sheep"></div>
+<div class="cap"><span class="code">MT-03</span><span class="t">Bighorn Sheep</span><span class="tag orig">Original</span></div></div><div class="card big"><div class="mat"><img src="images-web/MT-04.jpg" alt="Montana Grizzly"></div>
+<div class="cap"><span class="code">MT-04</span><span class="t">Montana Grizzly</span><span class="tag orig">Original</span></div></div></div>
+<footer class="pf"><span>Happy Place Ink · Art by Traci Anderson</span><span>Wholesale Collection 2026</span><span>traciandersonart@gmail.com</span></footer>
+</section></div>
+<div class="sheet"><section class="page coll" style="--accent:#1F8F8C">
+<header class="ch"><div><div class="kick">Collection · MN · page 1 of 2</div><h2>Minnesota</h2></div><p>My Minnesota Wildlife &amp; Landmarks series: lakes, landmarks and Northwoods wildlife from the state where I grew up.</p></header>
+<div class="grid g4"><div class="card"><div class="mat"><img src="images-web/MN-01.jpg" alt="Vergas Loon (Landmark)"></div>
+<div class="cap"><span class="code">MN-01</span><span class="t">Vergas Loon (Landmark)</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-02.jpg" alt="Spoonbridge and Cherry"></div>
+<div class="cap"><span class="code">MN-02</span><span class="t">Spoonbridge and Cherry</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-03.jpg" alt="Vibrant Loon"></div>
+<div class="cap"><span class="code">MN-03</span><span class="t">Vibrant Loon</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-04.jpg" alt="Earthtone Loon"></div>
+<div class="cap"><span class="code">MN-04</span><span class="t">Earthtone Loon</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-05.jpg" alt="Colorful Moose"></div>
+<div class="cap"><span class="code">MN-05</span><span class="t">Colorful Moose</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-06.jpg" alt="Northwoods Winter Moose"></div>
+<div class="cap"><span class="code">MN-06</span><span class="t">Northwoods Winter Moose</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-07.jpg" alt="Colorful Bald Eagle"></div>
+<div class="cap"><span class="code">MN-07</span><span class="t">Colorful Bald Eagle</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-08.jpg" alt="Bald Eagle, Winter Lake"></div>
+<div class="cap"><span class="code">MN-08</span><span class="t">Bald Eagle, Winter Lake</span><span class="tag ai">AI-assisted</span></div></div></div>
+<footer class="pf"><span>Happy Place Ink · Art by Traci Anderson</span><span>Wholesale Collection 2026</span><span>traciandersonart@gmail.com</span></footer>
+</section></div>
+<div class="sheet"><section class="page coll" style="--accent:#1F8F8C">
+<header class="ch"><div><div class="kick">Collection · MN · page 2 of 2</div><h2>Minnesota</h2></div><p>More from the Minnesota Wildlife &amp; Landmarks series: bears, foxes, an owl, a timberwolf and a whitetail buck.</p></header>
+<div class="grid g4"><div class="card"><div class="mat"><img src="images-web/MN-09.jpg" alt="Vibrant Black Bear"></div>
+<div class="cap"><span class="code">MN-09</span><span class="t">Vibrant Black Bear</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-10.jpg" alt="Earthtone Black Bear"></div>
+<div class="cap"><span class="code">MN-10</span><span class="t">Earthtone Black Bear</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-11.jpg" alt="Colorful Red Fox"></div>
+<div class="cap"><span class="code">MN-11</span><span class="t">Colorful Red Fox</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-12.jpg" alt="Red Fox, Winter Woodland"></div>
+<div class="cap"><span class="code">MN-12</span><span class="t">Red Fox, Winter Woodland</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-13.jpg" alt="Great Horned Owl"></div>
+<div class="cap"><span class="code">MN-13</span><span class="t">Great Horned Owl</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-14.jpg" alt="Timberwolf"></div>
+<div class="cap"><span class="code">MN-14</span><span class="t">Timberwolf</span><span class="tag ai">AI-assisted</span></div></div><div class="card"><div class="mat"><img src="images-web/MN-15.jpg" alt="Whitetail Deer, Wildflower Meadow"></div>
+<div class="cap"><span class="code">MN-15</span><span class="t">Whitetail Deer, Wildflower Meadow</span><span class="tag ai">AI-assisted</span></div></div><div class="note"><h3>Up North favorites</h3><p>Loons, moose, bears and the Spoonbridge are perfect for lake country gift shops, cabins and Minnesota-made displays.</p><p style="margin-top:.1in">Many designs come in a colorful version and a calmer earthtone or winter version.</p></div></div>
+<footer class="pf"><span>Happy Place Ink · Art by Traci Anderson</span><span>Wholesale Collection 2026</span><span>traciandersonart@gmail.com</span></footer>
+</section></div>
+<div class="sheet"><section class="page coll" style="--accent:#6DB36B">
+<header class="ch"><div><div class="kick">Collection · WL</div><h2>Wildlife</h2></div><p>Happy Place Animals: farm, prairie and woodland friends with personality.</p></header>
+<div class="grid g4"><div class="card"><div class="mat"><img src="images-web/WL-01.jpg" alt="Barn Owl"></div>
+<div class="cap"><span class="code">WL-01</span><span class="t">Barn Owl</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/WL-02.jpg" alt="Bison and Baby"></div>
+<div class="cap"><span class="code">WL-02</span><span class="t">Bison and Baby</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/WL-03.jpg" alt="Wild Mustang"></div>
+<div class="cap"><span class="code">WL-03</span><span class="t">Wild Mustang</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/WL-04.jpg" alt="Highland Cow"></div>
+<div class="cap"><span class="code">WL-04</span><span class="t">Highland Cow</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/WL-05.jpg" alt="Texas Longhorn"></div>
+<div class="cap"><span class="code">WL-05</span><span class="t">Texas Longhorn</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/WL-06.jpg" alt="Giraffe and Calf"></div>
+<div class="cap"><span class="code">WL-06</span><span class="t">Giraffe and Calf</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/WL-07.jpg" alt="Busy Beaver"></div>
+<div class="cap"><span class="code">WL-07</span><span class="t">Busy Beaver</span></div></div><div class="card"><div class="mat"><img src="images-web/WL-08.jpg" alt="Vibrant Raccoon"></div>
+<div class="cap"><span class="code">WL-08</span><span class="t">Vibrant Raccoon</span></div></div></div>
+<footer class="pf"><span>Happy Place Ink · Art by Traci Anderson</span><span>Wholesale Collection 2026</span><span>traciandersonart@gmail.com</span></footer>
+</section></div>
+<div class="sheet"><section class="page coll" style="--accent:#EE8CB0">
+<header class="ch"><div><div class="kick">Collection · FW</div><h2>Florals &amp; Whimsical</h2></div><p>Sunny florals, sweet nursery animals and Happy Place Pups.</p></header>
+<div class="grid g4"><div class="card"><div class="mat"><img src="images-web/FW-01.jpg" alt="Sunshine in a Pot (Lemon Tree)"></div>
+<div class="cap"><span class="code">FW-01</span><span class="t">Sunshine in a Pot (Lemon Tree)</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/FW-02.jpg" alt="Flower Pot Still Life"></div>
+<div class="cap"><span class="code">FW-02</span><span class="t">Flower Pot Still Life</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/FW-03.jpg" alt="Wildflower Mason Jar"></div>
+<div class="cap"><span class="code">FW-03</span><span class="t">Wildflower Mason Jar</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/FW-04.jpg" alt="Tied Tropical Bouquet"></div>
+<div class="cap"><span class="code">FW-04</span><span class="t">Tied Tropical Bouquet</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/FW-05.jpg" alt="Sloth"></div>
+<div class="cap"><span class="code">FW-05</span><span class="t">Sloth</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/FW-06.jpg" alt="Red Squirrel"></div>
+<div class="cap"><span class="code">FW-06</span><span class="t">Red Squirrel</span></div></div><div class="card"><div class="mat"><img src="images-web/FW-07.jpg" alt="Bernese Mountain Dog"></div>
+<div class="cap"><span class="code">FW-07</span><span class="t">Bernese Mountain Dog</span><span class="tag orig">Original</span></div></div><div class="card"><div class="mat"><img src="images-web/FW-08.jpg" alt="Labradoodle / Goldendoodle"></div>
+<div class="cap"><span class="code">FW-08</span><span class="t">Labradoodle / Goldendoodle</span><span class="tag orig">Original</span></div></div></div>
+<footer class="pf"><span>Happy Place Ink · Art by Traci Anderson</span><span>Wholesale Collection 2026</span><span>traciandersonart@gmail.com</span></footer>
+</section></div>
+<div class="sheet"><section class="page std">
+<div class="kick">Line sheet</div>
+<h2>Products &amp; formats</h2>
+<p class="lead">Any design in this portfolio can be ordered in the formats below. Order by item code (for example MN-03) and format.</p>
+<div class="formats">
+ <div class="fmt" style="--c:var(--coral)"><h3>Matted art prints</h3><p>Ready for bins and gift tables in three easy sizes: 5x7, 8x10 and 11x14.</p></div>
+ <div class="fmt" style="--c:var(--teal)"><h3>Canvas wraps</h3><p>Ready-to-hang gallery-wrapped canvas.</p></div>
+ <div class="fmt" style="--c:var(--sun)"><div class="opt">Optional</div><h3>Greeting cards</h3><p>Select designs as cards. Ask which designs are available.</p></div>
+ <div class="fmt" style="--c:var(--pink)"><div class="opt">Optional</div><h3>Stickers</h3><p>Fun add-on for the register. Ask which designs are available.</p></div>
+</div>
+<div class="req"><div class="kick" style="color:#fff">Wholesale pricing</div><p>Wholesale pricing, minimums and consignment options available on request: email <b>traciandersonart@gmail.com</b>.</p></div>
+<div class="peek"><div class="kick">Mix &amp; match across every collection</div><div class="row"><img src="images-web/MN-01.jpg" alt=""><img src="images-web/MT-02.jpg" alt=""><img src="images-web/FW-02.jpg" alt=""><img src="images-web/WL-04.jpg" alt=""><img src="images-web/MN-11.jpg" alt=""></div></div>
+<footer class="pf"><span>Happy Place Ink · Art by Traci Anderson</span><span>Wholesale Collection 2026</span><span>traciandersonart@gmail.com</span></footer>
+</section></div>
+<div class="sheet"><section class="page std">
+<div class="kick">Ordering</div>
+<h2>How to order</h2>
+<p class="lead">Ordering is simple and personal. Everything goes through email, so you can reach me directly.</p>
+<div class="steps">
+ <div class="step" style="--c:var(--coral)"><div class="n">1</div><h3>Pick your favorites</h3><p>Browse the collections and note the item code for each design you want.</p></div>
+ <div class="step" style="--c:var(--teal)"><div class="n">2</div><h3>Email your order</h3><p>Send item codes, formats/sizes and quantities, plus your shop name and shipping address.</p><div class="ex">MN-03 · 8x10 matted print · qty 6</div></div>
+ <div class="step" style="--c:var(--sun)"><div class="n">3</div><h3>Confirm &amp; ship</h3><p>I&rsquo;ll reply to confirm availability, pricing and timing, then send your invoice.</p></div>
+</div>
+<div class="two">
+ <div class="terms"><h3>Wholesale terms</h3><p class="reqline">Wholesale pricing, minimums and consignment options available on request: email <b>traciandersonart@gmail.com</b>.</p><p class="reqsub">Tell me your shop name and location, and I&rsquo;ll send current pricing and details.</p></div>
+ <div class="contact"><h3>Contact Traci</h3>
+  <div class="li"><b>Email</b>traciandersonart@gmail.com</div>
+  <div class="li"><b>Etsy shop</b>happyplaceinkandart.etsy.com</div>
+  <div class="li"><b>Website</b>happyplaceink.com</div>
+  <div class="li"><b>Roots</b>Minnesota · Montana</div>
+ </div>
+</div>
+<footer class="pf"><span>Happy Place Ink · Art by Traci Anderson</span><span>Wholesale Collection 2026</span><span>traciandersonart@gmail.com</span></footer>
+</section></div>
+<div class="sheet"><section class="page back">
+<div class="strip" style="top:.4in"><img src="images-web/MN-03.jpg" alt=""><img src="images-web/FW-01.jpg" alt=""><img src="images-web/MT-02.jpg" alt=""><img src="images-web/WL-04.jpg" alt=""><img src="images-web/MN-02.jpg" alt=""></div>
+<div class="panel">
+ <img class="logo" src="images/logo.png" alt="Happy Place Ink">
+ <div class="artist script">Art by Traci Anderson</div>
+ <div class="line"><b>traciandersonart@gmail.com</b><br>Etsy: happyplaceinkandart.etsy.com<br>happyplaceink.com · Minnesota roots · Montana love</div>
+ <div class="thanks">Thank you for supporting a little happy place!</div>
+</div>
+<div class="strip" style="bottom:.4in"><img src="images-web/WL-01.jpg" alt=""><img src="images-web/MN-11.jpg" alt=""><img src="images-web/FW-03.jpg" alt=""><img src="images-web/MT-01.jpg" alt=""><img src="images-web/FW-05.jpg" alt=""></div>
+</section></div>
+</div>
+<footer class="web-foot">&copy; 2026 Happy Place Ink &middot; Wholesale inquiries: <a href="mailto:traciandersonart@gmail.com" style="color:#167E87">traciandersonart@gmail.com</a></footer>
+<script>
+(function(){
+  var PAGE=11*96;
+  function fit(){
+    var w=document.documentElement.clientWidth;
+    var avail=Math.min(w-(w<760?16:32), PAGE);
+    var z=Math.min(1, avail/PAGE);
+    var sheets=document.querySelectorAll('.sheet');
+    for(var i=0;i<sheets.length;i++){sheets[i].style.zoom=z;}
+  }
+  window.addEventListener('resize',fit);
+  window.addEventListener('load',fit);
+  fit();
+})();
+</script>
+</body></html>
