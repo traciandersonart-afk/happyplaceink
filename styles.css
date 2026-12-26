@@ -133,3 +133,16 @@ a{color:inherit}
 @media (max-width:640px){
   .badge-best{top:8px;left:8px;font-size:.66rem;padding:6px 9px}
 }
+
+/* Multi-link book cards (Amazon/Gumroad + Paperback on Lulu) */
+.book-multi .book-cover{cursor:pointer}
+.book-actions{margin-top:auto;padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.book-btn{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-family:Poppins,system-ui,sans-serif;font-weight:600;font-size:.88rem;line-height:1.25;padding:9px 10px;border-radius:999px;border:1.5px solid var(--teal);transition:background .15s ease,color .15s ease,filter .15s ease}
+.book-btn-primary{background:#fff;color:var(--teal)}
+.book-btn-primary:hover{background:var(--aqua-soft)}
+.book-btn-lulu{background:var(--teal);color:#fff}
+.book-btn-lulu:hover{filter:brightness(1.08)}
+@media (max-width:760px){
+  .book-actions{gap:6px;padding-top:10px}
+  .book-btn{font-size:.78rem;padding:8px 6px}
+}
